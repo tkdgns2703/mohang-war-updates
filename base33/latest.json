@@ -1,9 +1,9 @@
 {
- "ver": 42,
+ "ver": 43,
  "base": 33,
- "file": "v42.pck",
- "size": 17268516,
- "sha256": "d3ec8fe818fde70324427fb043e829ddfb1c95afea0b0ea7c50225a41aea05da",
- "note": "항공모함과 상륙함의 비행기가 진짜로 떠서 싸운다. 항공모함은 뒤쪽에서 전투기를 띄우고 받고, 비행기가 먼저 적을 찾아 유도탄을 쏜다. 배 창에서 비행기를 따라가며 볼 수 있다",
- "sig": "idugOTDEwT58QqsH3FMUplpcLqqtSNvSqWTxnYD/9HHuwljEOBfKMpiuhqsyvI+FSc/9v08/PAagJN2XelcLFKVsq+tLIm4fEfXtcSWhxGgpCp+DFFZfDcZNzRFPea67+f0P2TbnlVXxu+tWDsJRswJK3gQqQfiRG6ZqeZe98t7XUT7J76VnkR1dCR/0BkaWvHZs+Jdt7VdAbzc537iiWiNMvYVPOl88pyCu8z98pH+tkS2dL6QyifxKUX4dmry0G2pCVlwIb4pfizG4WFDDCfhV1dQ/mDJ5niw9CfzvWwwHPHyybICzTErHsNh3jueNoV/DnsllW1UZNCGpqGR7sA=="
+ "file": "v43.pck",
+ "size": 17328872,
+ "sha256": "aec83c73cb11fc5c0440845523c55d611c10e66e255e80410a0e31d2ebbf07ae",
+ "note": "함대 편제 창 새로 만듦: 끌어 놓기, 배 표, 되돌리기, 잠그기",
+ "sig": "jENglVVlRvFsCiXPKeDcg612ojfF2p9vlRlKWQHD03jDYhXzOJoZFfkwFNc88Tcnq/MetO2jdKY3xPpZ663jiIM9rf+vdUxOuYQtsVktBTSFOUg15YLN/POXaBBzfn6Ve8vwuyMN9vj+miDVtnBC/52O0E2YCrFEeh+IHnuGBkVGss0bKlRI7cfI5encYxxCsiyX73VxIPYlNE5t6I7f2BwTpDpAMhSPYNlHgf0ew2VDx54npTPhx4/uBMk6PKRL2IrZkykz0giACVRFaI37ixVTMx01thIKGwV7WEpUJ5IAr8JumBPPSPwt+bHn2rqPS7vUgb5bL2K0mIcIB5ib+A=="
 }
