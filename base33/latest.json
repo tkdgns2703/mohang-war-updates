@@ -1,9 +1,9 @@
 {
- "ver": 49,
+ "ver": 50,
  "base": 33,
- "file": "v49.pck",
- "size": 20582356,
- "sha256": "9eec99cd717976cbe5536ffe7c123d64df42961c876953696c40b3e663b4379f",
- "note": "배마다 함포, 유도탄, 방어, 선체와 기관을 두 번씩 개량하고 개량형까지 올린다. 새로 단 장비는 배에 그대로 보인다. 쓰던 배를 윗급 배로 바꿔 짓는 대체 건조와 어려운 작전도 생겼다.",
- "sig": "X1JphEJ+ypLnTBEIGfwxT/wrGTY5OO3eunptdISKLH0KQutK8xVV2jZD+eDFmAkH6aADLRD7kcvU+1nTCSESnIV8oL/xumjuZmAFGgPdOO6+54c3x4JxD7FDj4BxbhCqR6dc58Kl1JZDmzFoKEmzHmMWnx8trbUpkJRiMm/6B6Xac7LkBo53BZN+9r7FioaZP3Pghf7s5g98DFYRx/fhblo1RT7VuvXPdpHndrkt2w2uUocXbQ8H0DB/8wO7JjQ9nSchKZTGJ3gMTS6gFNx0OF8i+4lZLWCPSew3BSw/IXYk3lmBggkQWR2p4wGWirWEFVC8ZYlLtpc7dR8RLmfuAA=="
+ "file": "v50.pck",
+ "size": 23312068,
+ "sha256": "1edcc91ad034cf638d9c2b119498021c26538473524257998a1626a8722cc2c5",
+ "note": "배마다 이름과 선체 번호가 붙는다. 뱃머리에 번호, 배꼬리에 이름이 적힌다. 이지스 구축함은 가까운 우리 배로 오는 유도탄을 대신 막고, 이지스 구축함과 헬기 구축함에 RAM, 골키퍼, 해성, 청상어를 달았다",
+ "sig": "jxCPH4Zb8Xe9PyL5K/q3huTmTT9FOceeKKomPJWlNNKBzqLkwFt0bRRXcRpZ5mpZxCmRNmLyj+l9oLFp43q/yaMRJkl/lDI6pNQr0ekLTNen8JQiFOUq3euDVwOxWaiW5kmmpRcrfLdv9HuUbuMMAj815gIBwG7rXzlhtpXE7oki1grC+eJT+EQl7raS3I8v0b0x69knBtXJGdPeq1u+cYHHOCgxDtOqfey7OGzLNPKHrz7AorRfmaV36VhDh674EVMNisw52O6yIymC27PP9nGOEHoV1hNb27QLwT6QEtZFy0h9eLgciuVqk0xUJbfQQwAoqcERmKB+JL1UnqoF/w=="
 }
