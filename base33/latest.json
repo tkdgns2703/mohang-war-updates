@@ -1,9 +1,9 @@
 {
- "ver": 45,
+ "ver": 46,
  "base": 33,
- "file": "v45.pck",
- "size": 22921484,
- "sha256": "2e6e0291e5bf58a51dd1cf491cd9e7265f846eed93f7c101b049e6e083623503",
- "note": "육상 방어. 기지 건설의 방어 탭에서 전탐감시대, 신궁대공포대, 근접방어포대, 유도탄기지를 언덕에 짓는다. 해적이 습격할 때 자폭 무인기도 날려 보낸다",
- "sig": "RyJ3RpKHsnx8otlNxP+9nZg/7yh5/wO8N1slV2remdu8NnXyg6wX/fJ9kDlSJo4OB/jGQA+Yl0Lb0ZBaQ3qrrvgPxMcI4Y9u1/zbMk9rV8OCxkWNqlHCByyBn/WSk0KUVd6uk9hgsQ1Yg0ormzLRcsv4Lv6KIVdboQf7X+6kD6QydWet50PW7qvXSjHsTWAb4yY9eps06uc+9ZZMiJovdXbOhUUIw3p6xq24ktrtJuPlcULfLhHMx/4ArM6DHggvoYwT5AXNJQ/ZDGkfuGvGN1QURO76dza9P8VixnsVWeeQ5rqE5cPlxyzuZmn6iwf/qVs/79b8E/iaIgZ91fPhHA=="
+ "file": "v46.pck",
+ "size": 13713208,
+ "sha256": "8d40b31f1e72cd65f4e7a3046f1c08f37062ba63256ecad751ee6565757269ae",
+ "note": "외항 부두를 여섯 개까지 짓고, 4부두부터는 항공모함도 부두에 댄다. 게임은 한 번에 하나만 켜진다",
+ "sig": "LtdZwrEge8mB0mDfyG2znHZcPnl281uccM6Ze/Ok90l5XJr6xq9xZ2N8ShvDNLTh90u0bvwMVfN75xeV3VhKknc/+tiG+b9yJ2S1/qVCdUfxjCF2vAllRYYKd3Wm+oIme7Zp9ON/0fqhNP0eVTqyaxYcjJLjbhKpMA22t8JoFnt2ICRnE1fY2i6kYHdqQUwot+h8MmnuyUrurIIZqfaizHIJ0YA3AGrO259Jc1I+tKR7cyj5Lqwlw+PDJ45Y2s/GXmkKBNbj+1ERFtjk9wDDi7U3wBXagcleKC2JjwdMvGvAJiMhZzjytdY+efn0Nx9vtTqAdRKLllneMm65HlN76Q=="
 }
