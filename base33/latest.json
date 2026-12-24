@@ -1,9 +1,9 @@
 {
- "ver": 43,
+ "ver": 44,
  "base": 33,
- "file": "v43.pck",
- "size": 17328872,
- "sha256": "aec83c73cb11fc5c0440845523c55d611c10e66e255e80410a0e31d2ebbf07ae",
- "note": "함대 편제 창 새로 만듦: 끌어 놓기, 배 표, 되돌리기, 잠그기",
- "sig": "jENglVVlRvFsCiXPKeDcg612ojfF2p9vlRlKWQHD03jDYhXzOJoZFfkwFNc88Tcnq/MetO2jdKY3xPpZ663jiIM9rf+vdUxOuYQtsVktBTSFOUg15YLN/POXaBBzfn6Ve8vwuyMN9vj+miDVtnBC/52O0E2YCrFEeh+IHnuGBkVGss0bKlRI7cfI5encYxxCsiyX73VxIPYlNE5t6I7f2BwTpDpAMhSPYNlHgf0ew2VDx54npTPhx4/uBMk6PKRL2IrZkykz0giACVRFaI37ixVTMx01thIKGwV7WEpUJ5IAr8JumBPPSPwt+bHn2rqPS7vUgb5bL2K0mIcIB5ib+A=="
+ "file": "v44.pck",
+ "size": 17408872,
+ "sha256": "a389936e78582b583e01912347b0179c5abf0d5a8efad97c4f72f6872f7a8db2",
+ "note": "배를 고르고 바다를 우클릭하면 그리로 간다. 적을 우클릭하면 공격, 항구를 우클릭하면 귀환. Space로 멈추고 Ctrl+숫자로 부대 번호를 붙인다",
+ "sig": "o0C9Se9wTqvZtO6AZTgdGKUpqk9owLGDEDAFYghCR8ZSbEleVZgpEy9SuO8+iTauY/TRn0JF8IsfGZBsqjglbbs7Nnu/A0E53Uetg/Gns1le0Ni5opttCcE+EQMYQ3UrcDAgcsItbYnAWBg7axGrT4axWYrV3v1yBq+kfMrvAk2zAyc+6sTyroPyjcHNZnljPQSSyVWzJFZHB1w5Ce4FeInE8AJhx3tgc+endk4eJNXnU+GxSOZTHwfQblbka2qpNfQzskVFslcAd46fztvfTIVLNejG/6r4GHpo4JmQJ+GfVu9zlUHKbqebChX7/7w4sYkhA3LtKrFjwFgvwMxBew=="
 }
