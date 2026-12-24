@@ -1,9 +1,9 @@
 {
- "ver": 47,
+ "ver": 48,
  "base": 33,
- "file": "v47.pck",
- "size": 14086392,
- "sha256": "2a6f328471890faa11b53e70977b7ff32af6bcaddb63400e837cfd0bcd68e052",
- "note": "처음 하는 사람을 위한 튜토리얼과 F1 도움말. 다음 목표를 화면 왼쪽 위에서 볼 수 있다.",
- "sig": "oz9RZ3WaoqyxBWvpQpXGVerJzoOkAH7didOROvw/wch782FLVnB8XrFMzuLL+WkfWEfDdKguVLhFxAJaPQi7WuYjGU1S5SdY+F3HTlAymrGaZq5qNIJ8h47pWUugk3lkv1u7FlfOMlz0seT3autFnMCG5Xc8rwQkQLSarjYElU6GaMmE6jTCvkU75syVydKB6pFCHaS8ToRAyqr0WpNrDZROIP8Hxj4qfrAz38ybJTmAi5n2qHvkZGUkOmlba8YMol+GHpLCccn3cQKJvqlHjjWw0nkjYRYifgr/DgNUYgCLNEZIFXPQm5jcKgL6uK5ajtxXi/8qVFBMupN5I7JpqA=="
+ "file": "v48.pck",
+ "size": 19019588,
+ "sha256": "e4d007b9cc4e841b4698753e4aaa45956dab3f792f10c92e2f9aa6550de0e9c4",
+ "note": "종교관(교회, 법당, 성당)과 건물 행사 16가지. 행사를 열면 사기나 명성이 오르고, 연말에는 부두에 전구가 켜진다.",
+ "sig": "ivZjgxcHIXg9fPBSpnp5BOalv8vPfRfbtONgaP0GmZ4bOX7SgAkSBbz0sPya5osNksSLucLleQ1t+p7Mhc440RsCiGe9nonAo1g6SL86iw5vcJPaeMek2yjHVJaJYFNyT6YanZ8sbA5jVRF/+R9gw7RXNaeq6FFi9AtONeqXs46H8jpnd06xrhkjw5RPx3xVmrnBMUFFyyE+ZhjxlgUQmsBRGZeOhAk2PIayZJIVSQKIor2pt4SqHwcDobCOGvfjV8wTTZuEA7kvKu2YcU+1Pld2hBf2oJLo+vp5ZIlR+GiKrFMW55UXUvkcKsw75liDIpAaqPz4+NCyBhTeuvKnYQ=="
 }
