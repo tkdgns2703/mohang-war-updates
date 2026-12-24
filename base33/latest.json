@@ -1,9 +1,9 @@
 {
- "ver": 44,
+ "ver": 45,
  "base": 33,
- "file": "v44.pck",
- "size": 17408872,
- "sha256": "a389936e78582b583e01912347b0179c5abf0d5a8efad97c4f72f6872f7a8db2",
- "note": "배를 고르고 바다를 우클릭하면 그리로 간다. 적을 우클릭하면 공격, 항구를 우클릭하면 귀환. Space로 멈추고 Ctrl+숫자로 부대 번호를 붙인다",
- "sig": "o0C9Se9wTqvZtO6AZTgdGKUpqk9owLGDEDAFYghCR8ZSbEleVZgpEy9SuO8+iTauY/TRn0JF8IsfGZBsqjglbbs7Nnu/A0E53Uetg/Gns1le0Ni5opttCcE+EQMYQ3UrcDAgcsItbYnAWBg7axGrT4axWYrV3v1yBq+kfMrvAk2zAyc+6sTyroPyjcHNZnljPQSSyVWzJFZHB1w5Ce4FeInE8AJhx3tgc+endk4eJNXnU+GxSOZTHwfQblbka2qpNfQzskVFslcAd46fztvfTIVLNejG/6r4GHpo4JmQJ+GfVu9zlUHKbqebChX7/7w4sYkhA3LtKrFjwFgvwMxBew=="
+ "file": "v45.pck",
+ "size": 22921484,
+ "sha256": "2e6e0291e5bf58a51dd1cf491cd9e7265f846eed93f7c101b049e6e083623503",
+ "note": "육상 방어. 기지 건설의 방어 탭에서 전탐감시대, 신궁대공포대, 근접방어포대, 유도탄기지를 언덕에 짓는다. 해적이 습격할 때 자폭 무인기도 날려 보낸다",
+ "sig": "RyJ3RpKHsnx8otlNxP+9nZg/7yh5/wO8N1slV2remdu8NnXyg6wX/fJ9kDlSJo4OB/jGQA+Yl0Lb0ZBaQ3qrrvgPxMcI4Y9u1/zbMk9rV8OCxkWNqlHCByyBn/WSk0KUVd6uk9hgsQ1Yg0ormzLRcsv4Lv6KIVdboQf7X+6kD6QydWet50PW7qvXSjHsTWAb4yY9eps06uc+9ZZMiJovdXbOhUUIw3p6xq24ktrtJuPlcULfLhHMx/4ArM6DHggvoYwT5AXNJQ/ZDGkfuGvGN1QURO76dza9P8VixnsVWeeQ5rqE5cPlxyzuZmn6iwf/qVs/79b8E/iaIgZ91fPhHA=="
 }
