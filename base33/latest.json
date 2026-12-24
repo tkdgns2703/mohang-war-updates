@@ -1,9 +1,9 @@
 {
- "ver": 41,
+ "ver": 42,
  "base": 33,
- "file": "v41.pck",
- "size": 16073892,
- "sha256": "2fb1ff051f4f4401696f0b0d923cd87149c8ef87eeb72ad2f8ea2dd785d0aa8f",
- "note": "큰 배가 항구 입구에 겹쳐 놓이던 문제를 고쳤다. 부두와 정박지가 차면 앞바다에서 빈 물을 찾아 닻을 내린다",
- "sig": "p7XJfMkF8Rizvw7j3TnrEszVEwYhiM+iBnKIE2yjY/fo/JJNl8JJIFWBYlFY+0zkmA7VoqIjx8Fni+jDMX8J+F7QV7GzQXwyX0kyroSt+QuuUQcwdTOdDvpuQAvB7ARqwH/KDrbCklNLrDBtdMNn0duIUrkUpcEpDCggc+yexX5JurdPHL2gCinhMVS3ytRfqBI1+AzSss587gu8XanMw4ts+pQr+lH5Bnzsqv2cQevCj08rCIJ2p6fu2TgzdfeSJ5oUTOG4nVVVeJofK/KGS1dPcjspZNISi+Ntu2L55ZSUXE9++SUT5PKccUjHCtkSUvzD8c6pjhiySEH84uWbMA=="
+ "file": "v42.pck",
+ "size": 17268516,
+ "sha256": "d3ec8fe818fde70324427fb043e829ddfb1c95afea0b0ea7c50225a41aea05da",
+ "note": "항공모함과 상륙함의 비행기가 진짜로 떠서 싸운다. 항공모함은 뒤쪽에서 전투기를 띄우고 받고, 비행기가 먼저 적을 찾아 유도탄을 쏜다. 배 창에서 비행기를 따라가며 볼 수 있다",
+ "sig": "idugOTDEwT58QqsH3FMUplpcLqqtSNvSqWTxnYD/9HHuwljEOBfKMpiuhqsyvI+FSc/9v08/PAagJN2XelcLFKVsq+tLIm4fEfXtcSWhxGgpCp+DFFZfDcZNzRFPea67+f0P2TbnlVXxu+tWDsJRswJK3gQqQfiRG6ZqeZe98t7XUT7J76VnkR1dCR/0BkaWvHZs+Jdt7VdAbzc537iiWiNMvYVPOl88pyCu8z98pH+tkS2dL6QyifxKUX4dmry0G2pCVlwIb4pfizG4WFDDCfhV1dQ/mDJ5niw9CfzvWwwHPHyybICzTErHsNh3jueNoV/DnsllW1UZNCGpqGR7sA=="
 }
