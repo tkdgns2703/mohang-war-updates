@@ -1,9 +1,9 @@
 {
- "ver": 39,
+ "ver": 40,
  "base": 33,
- "file": "v39.pck",
- "size": 15879996,
- "sha256": "d0f37bd4b28acd8b27a11c93224e2a7851cb06ca35f078f8f941bd5d28e2a29c",
- "note": "명성이 전보다 빨리 쌓인다. 배가 순간이동하거나 방파제에 박히던 것을 고쳤다. 정박한 배는 유도탄을 쏘지 않는다. 함대 편제에 '편제 모두 풀기'가 생겼고, 부두는 언제든 늘릴 수 있다.",
- "sig": "Fbk59SBKeguEJA6tyToCsE0xJSjhQmIRdr427fZxeW7hEBVOV8Qq6TA3fhP433yCruSZlsTFTCXVBK3CuddYWIY+e3NfSUvDVlIwR3LgRvq0m0KOJxWKUwh072Q2192OOhkyzc2m3CefZigC4xVeKkB6t3qmlxv5AjvmEwIUw0oRLajOskLyNMK94URWxUyUbZurhW5JkYJjRFnqwQ8mlsRzg/lFKLII1NO7wv9xLfohnMeNveBFbnPOCGxDl2GO4/bfc0BSE+tC7C+VRXWF5Jvu2sg/KXfCEy4BRvFi6JzGl/ic7hOchqbutHzytzzOjci54zZXt1W6snfNiUBiEA=="
+ "file": "v40.pck",
+ "size": 16058572,
+ "sha256": "1aab5c561e917e499e082999475aceb7d35f59d2d7db134b62c786c429aa662d",
+ "note": "작전은 적을 다 물리치면 바로 끝나고, 남은 적이 몇 척인지 보인다. 큰 배가 바위섬에 끼지 않는다. 전단으로 묶어도 전대나 편대만 골라 보낼 수 있다. 배와 건물을 누르면 창이 뜬다. 환경 설정, 예산 자동 수령, 건조 예약, 추천 편제가 생겼다. 앞바다에 선 배는 닻을 내린다.",
+ "sig": "TmKpMjyly4R34CYjgY+Y1wQkNw86rolbq2TmlS4LtjfQ+xbqUxIIdYwcaM8zzt/7bCPfLm7ybFJyuk9SdAUBf5Uu5QckQz2lh8e8RtYpJfriPJKpcWjylrs6l28HAPSAevTeBQOsBvZd9XpVEDZ2deGCgFWcr7FHumM2dGS2o4RLs/Llkb/eVapeOACgx4ugnILAakgNLaFzt5dl/cArJaY0ToFalYfUn89dQbbneUdz46Rtzkxkf7HYzyKFZfNlxFU11Jv/nsHpqTRjfmIPQtiMuEImVzPVdG6B98s7GPIKvoi8xiYPVC+Hcyt438xTt8GReS7TLsLyse6izpmZGw=="
 }
