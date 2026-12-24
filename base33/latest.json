@@ -1,9 +1,9 @@
 {
- "ver": 48,
+ "ver": 49,
  "base": 33,
- "file": "v48.pck",
- "size": 19019588,
- "sha256": "e4d007b9cc4e841b4698753e4aaa45956dab3f792f10c92e2f9aa6550de0e9c4",
- "note": "종교관(교회, 법당, 성당)과 건물 행사 16가지. 행사를 열면 사기나 명성이 오르고, 연말에는 부두에 전구가 켜진다.",
- "sig": "ivZjgxcHIXg9fPBSpnp5BOalv8vPfRfbtONgaP0GmZ4bOX7SgAkSBbz0sPya5osNksSLucLleQ1t+p7Mhc440RsCiGe9nonAo1g6SL86iw5vcJPaeMek2yjHVJaJYFNyT6YanZ8sbA5jVRF/+R9gw7RXNaeq6FFi9AtONeqXs46H8jpnd06xrhkjw5RPx3xVmrnBMUFFyyE+ZhjxlgUQmsBRGZeOhAk2PIayZJIVSQKIor2pt4SqHwcDobCOGvfjV8wTTZuEA7kvKu2YcU+1Pld2hBf2oJLo+vp5ZIlR+GiKrFMW55UXUvkcKsw75liDIpAaqPz4+NCyBhTeuvKnYQ=="
+ "file": "v49.pck",
+ "size": 20582356,
+ "sha256": "9eec99cd717976cbe5536ffe7c123d64df42961c876953696c40b3e663b4379f",
+ "note": "배마다 함포, 유도탄, 방어, 선체와 기관을 두 번씩 개량하고 개량형까지 올린다. 새로 단 장비는 배에 그대로 보인다. 쓰던 배를 윗급 배로 바꿔 짓는 대체 건조와 어려운 작전도 생겼다.",
+ "sig": "X1JphEJ+ypLnTBEIGfwxT/wrGTY5OO3eunptdISKLH0KQutK8xVV2jZD+eDFmAkH6aADLRD7kcvU+1nTCSESnIV8oL/xumjuZmAFGgPdOO6+54c3x4JxD7FDj4BxbhCqR6dc58Kl1JZDmzFoKEmzHmMWnx8trbUpkJRiMm/6B6Xac7LkBo53BZN+9r7FioaZP3Pghf7s5g98DFYRx/fhblo1RT7VuvXPdpHndrkt2w2uUocXbQ8H0DB/8wO7JjQ9nSchKZTGJ3gMTS6gFNx0OF8i+4lZLWCPSew3BSw/IXYk3lmBggkQWR2p4wGWirWEFVC8ZYlLtpc7dR8RLmfuAA=="
 }
