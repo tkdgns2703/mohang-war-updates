@@ -1,9 +1,9 @@
 {
- "ver": 50,
+ "ver": 51,
  "base": 33,
- "file": "v50.pck",
- "size": 23312068,
- "sha256": "1edcc91ad034cf638d9c2b119498021c26538473524257998a1626a8722cc2c5",
- "note": "배마다 이름과 선체 번호가 붙는다. 뱃머리에 번호, 배꼬리에 이름이 적힌다. 이지스 구축함은 가까운 우리 배로 오는 유도탄을 대신 막고, 이지스 구축함과 헬기 구축함에 RAM, 골키퍼, 해성, 청상어를 달았다",
- "sig": "jxCPH4Zb8Xe9PyL5K/q3huTmTT9FOceeKKomPJWlNNKBzqLkwFt0bRRXcRpZ5mpZxCmRNmLyj+l9oLFp43q/yaMRJkl/lDI6pNQr0ekLTNen8JQiFOUq3euDVwOxWaiW5kmmpRcrfLdv9HuUbuMMAj815gIBwG7rXzlhtpXE7oki1grC+eJT+EQl7raS3I8v0b0x69knBtXJGdPeq1u+cYHHOCgxDtOqfey7OGzLNPKHrz7AorRfmaV36VhDh674EVMNisw52O6yIymC27PP9nGOEHoV1hNb27QLwT6QEtZFy0h9eLgciuVqk0xUJbfQQwAoqcERmKB+JL1UnqoF/w=="
+ "file": "v51.pck",
+ "size": 23402432,
+ "sha256": "85ff566aecfdbc0b2cde216d0b301513d9d31a379d35da22e3b3e40c51da73b0",
+ "note": "승격할 때마다 사령부가 커진다. 짓거나 증축하면 비계와 안전망이 둘러서고, 승격하면 새로 열린 배와 시설을 사진으로 알려 준다",
+ "sig": "Pn+oTpJ37gEbNQQApDhpNtQPHe6uwPrgHiCLnCX+VRsifDMX1tSjSrLDaAZe0Rv/d7vdrRoMM3jkOfr3vzqfCpN/6wiYyhl4rwKBPHpQh9tnULLmnkyN2Zc7t+I/lxM32sWtgVH67KvQQuBMvsgji5fUgpB3PClyBU2OY1yZ+krhJwmzto/NhPaeOfxF31Ys2SC8w5eE/NMvR2sTeXhc6wM86cJK1JrXRSH/15yhrt/x5VOLMjPx4gN2W8qKkwYHOGagPXfLsfyOhEqsaoOhFUiGqy8liDWR0Bb2MLZoaCLbR2XKB0om0SicBm8AOz/W3vwtv5xrk5Szuy8kWULR1w=="
 }
