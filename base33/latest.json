@@ -1,9 +1,9 @@
 {
- "ver": 46,
+ "ver": 47,
  "base": 33,
- "file": "v46.pck",
- "size": 13713208,
- "sha256": "8d40b31f1e72cd65f4e7a3046f1c08f37062ba63256ecad751ee6565757269ae",
- "note": "외항 부두를 여섯 개까지 짓고, 4부두부터는 항공모함도 부두에 댄다. 게임은 한 번에 하나만 켜진다",
- "sig": "LtdZwrEge8mB0mDfyG2znHZcPnl281uccM6Ze/Ok90l5XJr6xq9xZ2N8ShvDNLTh90u0bvwMVfN75xeV3VhKknc/+tiG+b9yJ2S1/qVCdUfxjCF2vAllRYYKd3Wm+oIme7Zp9ON/0fqhNP0eVTqyaxYcjJLjbhKpMA22t8JoFnt2ICRnE1fY2i6kYHdqQUwot+h8MmnuyUrurIIZqfaizHIJ0YA3AGrO259Jc1I+tKR7cyj5Lqwlw+PDJ45Y2s/GXmkKBNbj+1ERFtjk9wDDi7U3wBXagcleKC2JjwdMvGvAJiMhZzjytdY+efn0Nx9vtTqAdRKLllneMm65HlN76Q=="
+ "file": "v47.pck",
+ "size": 14086392,
+ "sha256": "2a6f328471890faa11b53e70977b7ff32af6bcaddb63400e837cfd0bcd68e052",
+ "note": "처음 하는 사람을 위한 튜토리얼과 F1 도움말. 다음 목표를 화면 왼쪽 위에서 볼 수 있다.",
+ "sig": "oz9RZ3WaoqyxBWvpQpXGVerJzoOkAH7didOROvw/wch782FLVnB8XrFMzuLL+WkfWEfDdKguVLhFxAJaPQi7WuYjGU1S5SdY+F3HTlAymrGaZq5qNIJ8h47pWUugk3lkv1u7FlfOMlz0seT3autFnMCG5Xc8rwQkQLSarjYElU6GaMmE6jTCvkU75syVydKB6pFCHaS8ToRAyqr0WpNrDZROIP8Hxj4qfrAz38ybJTmAi5n2qHvkZGUkOmlba8YMol+GHpLCccn3cQKJvqlHjjWw0nkjYRYifgr/DgNUYgCLNEZIFXPQm5jcKgL6uK5ajtxXi/8qVFBMupN5I7JpqA=="
 }
