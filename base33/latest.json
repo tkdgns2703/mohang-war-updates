@@ -1,9 +1,9 @@
 {
- "ver": 54,
+ "ver": 55,
  "base": 33,
- "file": "v54.pck",
- "size": 28881976,
- "sha256": "ed208fe7cdc654402505487acf2f4f271739e8954bc177af4257d3acb4c00dd7",
- "note": "배에 적힌 선체 번호를 모두 뺐다",
- "sig": "c3HU/wyjZvLSpcGKME+65DTKdzqjJFA1UFkCEYNRq1AyfrqK3V7U56KFX/H4K/ySdLl051AD4slOYm90tS7RtBnDk8d9DXNbi5Xpo9+rzLaXPVF48dmyGzbnaZ8paTIPSv96lEFsdH8dfesgAiWM8yFh6OSpnAvh4RbIojTNzhC8MpGOpk+sjLt8RlfUGE1VuG2MeGlzHRRfdTUdnBmAa+OACART20OfE3whmsCdoiye6U9vH2IpIo106FJm/yPO92KL5hJ3gNzH1w2MKvVvY1QF6z0u+4ugvbM9yqUcQSUBfkSn/hHSEf2EOoNtEaWlzbAKMPhCbwCaBrimIzjnRw=="
+ "file": "v55.pck",
+ "size": 29385552,
+ "sha256": "011d0910a7cd06a876b403c6f92a890b1660b035bdd1e582c180ddb9aa49b36c",
+ "note": "잠수함이 물속에서 싸우고, 탄약창이 산속으로 들어갔다",
+ "sig": "E63kr3lEy2NN/bsAiu096eYY02foPacbLdD/mFQk2sAhna3YzMTLxi/qXvy3tEO+7YBjMBQZeq18N+dZQD5W8LzT4UVZmPJHvB/NXkYeIwquL7/DFxaCl5qtDCRH82LWPvXXwbGBXi3DCmGNzF5Z/06rTUTuYPvy6DwQCzLNrJnj6CzJh751eZONZfbbbAE6ScR5lNfRRHHNMGOVFC9S4tQXSTGy+BrOJB7ilKu0pPLjxi36Tq8qU5unW2jpLJArboBK4CE8LajHAghhpb2dKk/eM3IAuj+PgTZGoCpaXYpRBV+G1Nu4f705gp0FiioK12c4GxuIRBEVMZgZg5SZ9Q=="
 }
