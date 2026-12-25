@@ -1,9 +1,9 @@
 {
- "ver": 52,
+ "ver": 53,
  "base": 33,
- "file": "v52.pck",
- "size": 23685708,
- "sha256": "3620c49e96ac35698b03b44e9627677eea956d49ac53027b1af263b3a09a325c",
- "note": "외항 부두 공사에 해상 기중기선, 항타선, 콘크리트 바지선, 레미콘과 펌프카가 실제 순서대로 일한다. 공사 배는 먼바다에서 들어오고, 공사 물에는 다른 배가 들어가지 않는다",
- "sig": "FwSuexUNRKSOCvYuH+PJpIPGCnux2e7OBoFs7Yngoq8efdetyNn1g3KVvh0ZwIAbfxkdqIUolBpMNEtvP1AsGeq/Cc8YzN+FeF+Pl6XnQiCftEpE1aehjblTlfnu5Q23eNEnsVJR2sA4tv2SB6B2NgJ/WehpYNC8LRQshUjjAOE084UCnpcfRPRdnD8jKvVgdH7MSIzVp6HdW2NQpct6QXnGf+xCRzQcPwarsPYrONAMCZj0/jLC4GAcOW9bGW965buuvv6XaUNLF0qKMmjMJW0xlXUUtqbdL8ZX6KCZ/79OQAVxCgiR6ovuV2uk7u3xXEd1jYxeB3IlJwckDkhuCQ=="
+ "file": "v53.pck",
+ "size": 28911384,
+ "sha256": "03b1675e634993114c9d032eb92ec4a1c3ab8c9fa557472af359a07371de5a8b",
+ "note": "새 육상 건물 여덟 가지: 지휘통제실, 군사경찰대, 유류지원대, 군수물자창고, 기초군사교육단, 해군역사기록관, 기지의무대, 병기탄약창",
+ "sig": "W5QysgATb7icEa8vY4HPz0wAGQ3UnRPGdL0cLP069O+hDMWoiW+YA/Qk5jaocpF7Hl+Vigp4k8RhSxDgrFFcCSoqIULgVkbUuv8BUWhFuHwFzi1oSCC0MCcu1OzKLnBn8Avq9ek20ZWYKnrfycGIMR+nTwJH3iGHjHtrvQXlDhV5yKMJJ28N7lMyml6EsyLR/ywidB7yQZ6OOvQS7Qec6h30REHi6Bd3D+mAOkKCwuME3ejw9b63kitlUoNqU6gVHi726KZxt4E1EWZkNi6U0GKmspLvnl6pf9ygcHRDXwXQ29r9Y+y/BrJgI2jZrJSoAztRFdMCCOUjwwtgGtISvw=="
 }
