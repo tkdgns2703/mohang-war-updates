@@ -1,9 +1,9 @@
 {
- "ver": 53,
+ "ver": 54,
  "base": 33,
- "file": "v53.pck",
- "size": 28911384,
- "sha256": "03b1675e634993114c9d032eb92ec4a1c3ab8c9fa557472af359a07371de5a8b",
- "note": "새 육상 건물 여덟 가지: 지휘통제실, 군사경찰대, 유류지원대, 군수물자창고, 기초군사교육단, 해군역사기록관, 기지의무대, 병기탄약창",
- "sig": "W5QysgATb7icEa8vY4HPz0wAGQ3UnRPGdL0cLP069O+hDMWoiW+YA/Qk5jaocpF7Hl+Vigp4k8RhSxDgrFFcCSoqIULgVkbUuv8BUWhFuHwFzi1oSCC0MCcu1OzKLnBn8Avq9ek20ZWYKnrfycGIMR+nTwJH3iGHjHtrvQXlDhV5yKMJJ28N7lMyml6EsyLR/ywidB7yQZ6OOvQS7Qec6h30REHi6Bd3D+mAOkKCwuME3ejw9b63kitlUoNqU6gVHi726KZxt4E1EWZkNi6U0GKmspLvnl6pf9ygcHRDXwXQ29r9Y+y/BrJgI2jZrJSoAztRFdMCCOUjwwtgGtISvw=="
+ "file": "v54.pck",
+ "size": 28881976,
+ "sha256": "ed208fe7cdc654402505487acf2f4f271739e8954bc177af4257d3acb4c00dd7",
+ "note": "배에 적힌 선체 번호를 모두 뺐다",
+ "sig": "c3HU/wyjZvLSpcGKME+65DTKdzqjJFA1UFkCEYNRq1AyfrqK3V7U56KFX/H4K/ySdLl051AD4slOYm90tS7RtBnDk8d9DXNbi5Xpo9+rzLaXPVF48dmyGzbnaZ8paTIPSv96lEFsdH8dfesgAiWM8yFh6OSpnAvh4RbIojTNzhC8MpGOpk+sjLt8RlfUGE1VuG2MeGlzHRRfdTUdnBmAa+OACART20OfE3whmsCdoiye6U9vH2IpIo106FJm/yPO92KL5hJ3gNzH1w2MKvVvY1QF6z0u+4ugvbM9yqUcQSUBfkSn/hHSEf2EOoNtEaWlzbAKMPhCbwCaBrimIzjnRw=="
 }
