@@ -1,9 +1,9 @@
 {
- "ver": 56,
+ "ver": 57,
  "base": 33,
- "file": "v56.pck",
- "size": 30096068,
- "sha256": "91f55867e50d7974bc7696698c5f031b322e7fde4b78c21025ec29ec869660d1",
- "note": "기동 전대가 되면 방파제를 바다 쪽으로 넓혀 구축함도 항구 안에서 돈다",
- "sig": "MtATSJkWATAiSeuoD7ETVHJmyi3fOQLgUXT1uGre0MwM6cm76B609L6qnhzZyALNvtThImyJirhsHCkei5sHygozQOML13r+lWwlO0gmKRCX8EOuIGufvnRx/SbPv4Bol3g8jBR/p8ixc8c8UCnW+ir4ruoAmo/fQGXb0VM6v91MAsdpd+GnbJMjptw16Rp9RRlYSysN4GTJ42rsOiw5yyhM5ez92Je66Ja346aitLtmHimCk+a9+17oKQuuUjF3HVlH+3M1KhkHs3AKI8w/dy8CMggEpL/ehnj2iPz9uJUA/okrn/o4iwHKsFsRBPc6Qq9WI6mcFjfo8IeKYyMbFw=="
+ "file": "v57.pck",
+ "size": 30169168,
+ "sha256": "1fa8ad4624157fd43588dd05ed74dbffa0eda1987902af16f91877d1899d659e",
+ "note": "편대 전술 세 가지: 각개 사격, 집중 공격, 엄호 대형",
+ "sig": "MIJMVOqq2eMb4Bn4vLEno2xY4Bj4MLqxeBCCOB/X9wT4I7E2w4ZM5o0kIshX0imvJTBz02vYG+jb9rKVyFWpbA9JGRZp2zHuSV/u3spEbmq7bh9BxExNtGtFl84vfQDDMJaIOuX/3DIfiT+Uj4XRS1YDhXWPoJDaDpH+mgjcnaT2YhhcJNn70rqTnyFcNQ8rCCXv9xulp1sg+XGvBJ6ZVqxIumb3sZMw95nRHBnPIIcTY9k5Xz1ExxXnI3qiVOOCosUSrPutornr1M5vVcfAO+iSWLtl2REwdJmJB+cU/ueYbgNDfH2TxevwniT5nyduCSMvgNUNs1D8FVTrVqHOfA=="
 }
