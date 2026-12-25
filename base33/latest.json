@@ -1,9 +1,9 @@
 {
- "ver": 61,
+ "ver": 62,
  "base": 33,
- "file": "v61.pck",
- "size": 44964904,
- "sha256": "cb1462834a6630aff6691c356123900c273ff59250742663a5a79d526c4de9c1",
- "note": "해병대 2차 건물: 해안포 진지, 전차대, 항공대, 신병교육대. 자주포가 다가오는 적 배를 쏘고 전차와 헬기가 섬을 돈다",
- "sig": "b+DQG+7cYaWS1/qQMhvMJqK2VsAr5M8pqFvPn9jkFett/2hdBSWOK1SyTGDAvZhow1KEsRxLPTVSjvoA2efQ/BWssw8XouJrcFkW58SRxd5YVpKEdz1hcUG2fAOuddGzqy+L9aA+0vmizYlBQF9MrxRlvaz0ypY9zYbRDKh8DXzLvoqAZzeAQdeQiUR8RMO78GHxNXX4qiybtrJeV5mXpiEkiW7FovuWy41FTYDA14BzEhyQhPyV4EbuO5di95oodsafgHy7Ovby9PGpFYCGOAa2gEdqNtjROEopleByp5gazurej4qDkJRSoRRt6Zzbb2x3uxOe/2Jm+rpUj9BDAA=="
+ "file": "v62.pck",
+ "size": 48809632,
+ "sha256": "033a8735720958e83dd4338351df67570ca250e6754a5a00b9e2d573db345f57",
+ "note": "해병대 3차 건물: 정문, 역사관, 공수훈련장, 수색 훈련장. 헬기가 공수훈련장에 낙하산으로 짐을 떨어뜨리고 지게차가 거둔다",
+ "sig": "UXxxv91OjNspunQfQ194+L7fApyeXEXKQbbyQNl3u3wnej0EhhH7rjjCgi+nbyl59Rj5s5u2mPNnuMdUrPS2rpbHdomFH31TfCTpcyT1JLymQz5PcZmNMwIXRxX8m2/DaRhstxg4lisUqMO4iSsb+Hn4mgzRKMau5Ny6SLOjhRLJzRkEsmL9m+awzwRp+iQ/dMwg4hfmw+FuMJ4Xtjojn9ZTT12X0ZUAqXAgWbmHlBfzQAy5soQ7ghP8eFlXZRTBSVwkTnAoAEfDiXfqwjNJfiPliN3Wbd9CBJF0U8HUPxspu2L0+4hp8Qv0aguzV2PEhYYixEEA74rOhfay9u7RGQ=="
 }
