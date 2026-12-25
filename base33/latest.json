@@ -1,9 +1,9 @@
 {
- "ver": 51,
+ "ver": 52,
  "base": 33,
- "file": "v51.pck",
- "size": 23402432,
- "sha256": "85ff566aecfdbc0b2cde216d0b301513d9d31a379d35da22e3b3e40c51da73b0",
- "note": "승격할 때마다 사령부가 커진다. 짓거나 증축하면 비계와 안전망이 둘러서고, 승격하면 새로 열린 배와 시설을 사진으로 알려 준다",
- "sig": "Pn+oTpJ37gEbNQQApDhpNtQPHe6uwPrgHiCLnCX+VRsifDMX1tSjSrLDaAZe0Rv/d7vdrRoMM3jkOfr3vzqfCpN/6wiYyhl4rwKBPHpQh9tnULLmnkyN2Zc7t+I/lxM32sWtgVH67KvQQuBMvsgji5fUgpB3PClyBU2OY1yZ+krhJwmzto/NhPaeOfxF31Ys2SC8w5eE/NMvR2sTeXhc6wM86cJK1JrXRSH/15yhrt/x5VOLMjPx4gN2W8qKkwYHOGagPXfLsfyOhEqsaoOhFUiGqy8liDWR0Bb2MLZoaCLbR2XKB0om0SicBm8AOz/W3vwtv5xrk5Szuy8kWULR1w=="
+ "file": "v52.pck",
+ "size": 23685708,
+ "sha256": "3620c49e96ac35698b03b44e9627677eea956d49ac53027b1af263b3a09a325c",
+ "note": "외항 부두 공사에 해상 기중기선, 항타선, 콘크리트 바지선, 레미콘과 펌프카가 실제 순서대로 일한다. 공사 배는 먼바다에서 들어오고, 공사 물에는 다른 배가 들어가지 않는다",
+ "sig": "FwSuexUNRKSOCvYuH+PJpIPGCnux2e7OBoFs7Yngoq8efdetyNn1g3KVvh0ZwIAbfxkdqIUolBpMNEtvP1AsGeq/Cc8YzN+FeF+Pl6XnQiCftEpE1aehjblTlfnu5Q23eNEnsVJR2sA4tv2SB6B2NgJ/WehpYNC8LRQshUjjAOE084UCnpcfRPRdnD8jKvVgdH7MSIzVp6HdW2NQpct6QXnGf+xCRzQcPwarsPYrONAMCZj0/jLC4GAcOW9bGW965buuvv6XaUNLF0qKMmjMJW0xlXUUtqbdL8ZX6KCZ/79OQAVxCgiR6ovuV2uk7u3xXEd1jYxeB3IlJwckDkhuCQ=="
 }
