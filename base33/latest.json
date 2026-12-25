@@ -1,9 +1,9 @@
 {
- "ver": 58,
+ "ver": 59,
  "base": 33,
- "file": "v58.pck",
- "size": 38096140,
- "sha256": "43942133b03cc1adc08dc37f7e4e2b02f609eb650a39030e402441aee40ef3ba",
- "note": "해병대 섬: 서쪽 무인도에 터를 닦고 해병대 건물 다섯 채를 짓는다. 상륙장갑차가 섬과 바다를 돈다",
- "sig": "ARceJ/++88ce23T8sgpz3K762A2hgrmAvVo5vMAtlBFx/62pQWOHVyaiAVT0W9ZNbJDg+H20GaA2sTy6kGwBkPSKq0oOwx1vCcGkRBsdBr71/KEWf8UIOkGKcQITjamMKoRdC6/lhcxWA44MTqIL8JiQkQjbsubx3Vu8rtTrt9f1p599DqUaDCV6smp6DdtkPP2fF20JGxXRuvRjTcamG4t6nR9kwzSKCKyl2gOGEu/HnjaavtM8haPSqN3EPuC052ASfnFUCayWvEB8/yp/bRemPaKQA73JpALvnIwbOJX1YnSU28EtfviuPvfMg/j0r26Kn5elPWF+6N36kXiwgA=="
+ "file": "v59.pck",
+ "size": 38520532,
+ "sha256": "1a29dca99602f5a3874ee870de1f7d46aec05a42ef0846342fccbee14f410717",
+ "note": "해병대 섬 산비탈의 '무적해병' 글씨를 굵은 고딕체로 새로 새기고, 글씨가 휘지 않게 비탈을 고르게 다듬었다",
+ "sig": "IOc83CbG4FdeedDhbPJlgK+/f251N6tCCVD8trUj6TTN91d6ytbB2zJDUZRzWytW9U5cLb1YOwuB3XIO381eZ7iD9Ig8VdShjAB9/zwZrR1/Hiz/py70pdTSjKkzsgFjT1kHnAxsZFw6DZfDInH2Puy4Li4DvIEjItiRawHSCZVbeHGYG9EGXGxCJO7ZKeT5eKdlzLffGYzEQyDiKydK5ncF/88qK413C6j28g8jgj8nZpBQytvPQ33vKKYrUJ2oxfssOx8rk5k5b5X1F1loHAdMalP5/Jdz01ZpWoXy1Ouu28wj7gZdQNxHQb7N+Kd4053sI0BHjfiK2WVjvzPp6A=="
 }
