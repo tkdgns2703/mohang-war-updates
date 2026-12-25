@@ -1,9 +1,9 @@
 {
- "ver": 55,
+ "ver": 56,
  "base": 33,
- "file": "v55.pck",
- "size": 29385552,
- "sha256": "011d0910a7cd06a876b403c6f92a890b1660b035bdd1e582c180ddb9aa49b36c",
- "note": "잠수함이 물속에서 싸우고, 탄약창이 산속으로 들어갔다",
- "sig": "E63kr3lEy2NN/bsAiu096eYY02foPacbLdD/mFQk2sAhna3YzMTLxi/qXvy3tEO+7YBjMBQZeq18N+dZQD5W8LzT4UVZmPJHvB/NXkYeIwquL7/DFxaCl5qtDCRH82LWPvXXwbGBXi3DCmGNzF5Z/06rTUTuYPvy6DwQCzLNrJnj6CzJh751eZONZfbbbAE6ScR5lNfRRHHNMGOVFC9S4tQXSTGy+BrOJB7ilKu0pPLjxi36Tq8qU5unW2jpLJArboBK4CE8LajHAghhpb2dKk/eM3IAuj+PgTZGoCpaXYpRBV+G1Nu4f705gp0FiioK12c4GxuIRBEVMZgZg5SZ9Q=="
+ "file": "v56.pck",
+ "size": 30096068,
+ "sha256": "91f55867e50d7974bc7696698c5f031b322e7fde4b78c21025ec29ec869660d1",
+ "note": "기동 전대가 되면 방파제를 바다 쪽으로 넓혀 구축함도 항구 안에서 돈다",
+ "sig": "MtATSJkWATAiSeuoD7ETVHJmyi3fOQLgUXT1uGre0MwM6cm76B609L6qnhzZyALNvtThImyJirhsHCkei5sHygozQOML13r+lWwlO0gmKRCX8EOuIGufvnRx/SbPv4Bol3g8jBR/p8ixc8c8UCnW+ir4ruoAmo/fQGXb0VM6v91MAsdpd+GnbJMjptw16Rp9RRlYSysN4GTJ42rsOiw5yyhM5ez92Je66Ja346aitLtmHimCk+a9+17oKQuuUjF3HVlH+3M1KhkHs3AKI8w/dy8CMggEpL/ehnj2iPz9uJUA/okrn/o4iwHKsFsRBPc6Qq9WI6mcFjfo8IeKYyMbFw=="
 }
