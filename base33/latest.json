@@ -1,9 +1,9 @@
 {
- "ver": 69,
+ "ver": 70,
  "base": 33,
- "file": "v69.pck",
- "size": 54836612,
- "sha256": "0feb71b9d269891227667d03f02fdf1277f21122e442f6a95a4710736a3c31ad",
- "note": "전대로 싸우면 편대마다 역할을 나눠 맡는다. 주공은 앞장서 싸우고, 엄호는 곁에서 날아오는 유도탄을 막아 주고, 차단은 적 뒤로 돌아간다. 세 갈래로 나눠 서서 함께 들어가고, 앞뒤로 에워싼 적은 더 크게 다친다. 함대 편제의 '전대 추천'을 누르면 알맞은 편대끼리 묶어 준다. 싸우던 배가 바다 끝까지 나가거나 줄지어 서 버리던 문제도 고쳤다.",
- "sig": "ewjCCTgR9ePC6qMrGaB0sTxaVCsaKNCMIr4GwHO5nF0JQHCt9XKPs3UEUf0+IdrucuzgqvoIzd+Nwt3TQhu+9FAJ4lXEtzO1R4X2AElMZ1X2/82Z/TUibmc3/hczqGRtWg6oBgmEz8LOHjEH5YgExJIe65jrDVKrVCFvN5SBO+I5E/XitxH0VrXjT2izVbtaAAh1sM9eZJ1JUDhBG7sB/5t63qzvmP4VeLJtAnwGUZQtQHYlZV6A9gtUVOu8i2/vJVmDkC4hgGq1iEkJTWpcyqTqCZlY2U1/jHodfyOV9NobGLlMDAvOdfCe6dfau3zB48J2Fee4WIghYSpx1w9d1Q=="
+ "file": "v70.pck",
+ "size": 55086148,
+ "sha256": "c3ef47a08862efa44d2059d719af5d846c8c9b62020182beba4357d4783950dd",
+ "note": "함대 편제를 두 벌까지 적어 두고 한 번에 불러온다. 전단이 싸우러 가면 가장 큰 군함이 기함이 되고, 기함이 버티는 동안 역할의 효과가 커진다. 함대 사령부에는 적 항공모함 전단과 싸우는 새 작전이 들어온다. 적 비행기도 날아온다. 군수지원함이 함께 가면 장거리 초계와 원정 초계의 보수가 20% 늘어난다.",
+ "sig": "Hsgk09f7YJlhuAITArkvXjShlULwKF/NPGIfpmpQkPea0eyi6o8Jo1Ldngme6C/GQXF5Ccdq7a7PPEaSakNbJ7S31ZEMYUkdkQemf2R5Z/rHEXXHqUin2dLnvLDJK4iW3nc7nRQz/VZUOWJ2tQYDOop/ShZILNGb2GBn/axKIYCSqzmTTwRJsK+rnKXHB5QFzO9yLz1nVtkGnlhWe6/kjeZAiNy46lKNHe/Pnc88UWGY+O8Lbrj8eJFLLFWKBFwwubzhhdqAggBA93IFk+t3/eTau0CRnMus6ajV8rVZy0LppnP/8LYdz3KM9oAVINZP0w96nS4scbx5lY3HpCtqIg=="
 }
