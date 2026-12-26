@@ -1,9 +1,9 @@
 {
- "ver": 64,
+ "ver": 65,
  "base": 33,
- "file": "v64.pck",
- "size": 52311012,
- "sha256": "0585a5d52153be7202313b84d76976ab3ae56876ffe14afa799eb7536e861b99",
- "note": "해군 병사들이 기지에서 지낸다. 길과 부두를 오가고, 문 앞에서 경계를 서고, 연병장에서 행진하고 축구도 한다. 사람 수는 환경설정에서 고른다.",
- "sig": "J0DrrXZGg+9BT3VPi+4qYnx04wUJ2O2myxnI4/wsQzrGelpgiEOzdTxqWxtmfvt6bQg2ovSU5NrIhMye/GTF7Go6VlHZzo6cnP3ncG8jAkhPzNHsGrK5xBkiOuqUU2YsnSI37HF7aw81jktVkgHrscqySg7iXxkXQw3E3K4H1FbFoNfkitnpmvZA9R2e3bUsELqb72aAlqOXLXRkqwrAmt/ltz/2obLJQCfm+g44+moldhwHt5yfbskEbY9akRsI+bCKueWUBS9ADonsNQXF/ZcXYk02/ezY7qwlrA7xCS56QA+bxbjVAfAGBBcorToAk+6LYQm7PL7oFmZ1UklDOA=="
+ "file": "v65.pck",
+ "size": 52558396,
+ "sha256": "9b654d31f6aa2d0cfe6ce35770a63372683d579df04aa6e983c9d41a86fb2b43",
+ "note": "상륙 작전에 전차와 헬기가 함께 간다. 전차는 상륙주정을 타고 건너가 해변의 진지를 부수고, 헬기는 숨은 진지를 찾아낸다.",
+ "sig": "i5YExt7piLlU102+nggeI3TBV7aJgXcQ2kLJXNi+3erQq/tsCLSndnjgc43ba51uU+ijfCFdJ6x6NNRxln9tgW4GbqJ4PHaAb8r3Upoza216cvQxEEIBLz3gAC0csB9noMKsuzKPebNpH6o7Yc/HMFZO6lkJLKoTRP+IU8oWUC8ID0rNCPdCInE7VOFjHWFcnfuHOlARDjDJp49kxLg4jKPws8a6Rs2fipZ2EZnP6keqwNIVMCSTgpjXMwo4eaNYSxfdSPA5Ccv/5a4QHe6oGxJ7VVthtOU0uBJmzvhOEst/ffXUvXjSvIEApRNV+ESaJYChHlyxBo1v/dvJO+kqZA=="
 }
