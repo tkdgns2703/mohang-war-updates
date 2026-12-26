@@ -1,9 +1,9 @@
 {
- "ver": 62,
+ "ver": 63,
  "base": 33,
- "file": "v62.pck",
- "size": 48809632,
- "sha256": "033a8735720958e83dd4338351df67570ca250e6754a5a00b9e2d573db345f57",
- "note": "해병대 3차 건물: 정문, 역사관, 공수훈련장, 수색 훈련장. 헬기가 공수훈련장에 낙하산으로 짐을 떨어뜨리고 지게차가 거둔다",
- "sig": "UXxxv91OjNspunQfQ194+L7fApyeXEXKQbbyQNl3u3wnej0EhhH7rjjCgi+nbyl59Rj5s5u2mPNnuMdUrPS2rpbHdomFH31TfCTpcyT1JLymQz5PcZmNMwIXRxX8m2/DaRhstxg4lisUqMO4iSsb+Hn4mgzRKMau5Ny6SLOjhRLJzRkEsmL9m+awzwRp+iQ/dMwg4hfmw+FuMJ4Xtjojn9ZTT12X0ZUAqXAgWbmHlBfzQAy5soQ7ghP8eFlXZRTBSVwkTnAoAEfDiXfqwjNJfiPliN3Wbd9CBJF0U8HUPxspu2L0+4hp8Qv0aguzV2PEhYYixEEA74rOhfay9u7RGQ=="
+ "file": "v63.pck",
+ "size": 49968204,
+ "sha256": "6d59bd21bcb11cd39b8f5c58e9811609fd04e5f37cfb52dbd081d977f395ad72",
+ "note": "식당, 마트, 의무대, 종교관, 유류고, 탄약고를 해병대 색으로 섬에도 지을 수 있다. 건물 간판의 글씨를 또렷하게 새로 만들었다. 전차가 해변에 멈춰 서던 것과 헬기가 산등성이를 스치듯 넘던 것을 고쳤다.",
+ "sig": "boBwV3GA4Nk0Kl26Ga4XugeMi24TGV4ZZvjE3MSKiK6rQ26eNR4WMLwc1N20brPay8ILbsuoKkPemkBa3Nt/nnfRq+9FtVWI5vHVzlMB11QGJnwAX8GHs0Nh4SygYX1/3+pWMfSrmz+a95J1lLwFtoZSwny6BHb6N8eRHnteir30o8Ed6nJRs0dwwXEZQMqu+TdhkVzP/Xx8K2lXY15xjSLyxfzlfho/ec5Z5jk5jnzR82EhiLflHGIXajjY65JRg6o2Lcv1nlci2KzNojcg3Ju82xbLv/ITGV02qzaLZVS+yrviaGmqB8h14PI4x3RAKuBCiMoYSCRiVawyd3nEJQ=="
 }
