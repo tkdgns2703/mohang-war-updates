@@ -1,9 +1,9 @@
 {
- "ver": 68,
+ "ver": 69,
  "base": 33,
- "file": "v68.pck",
- "size": 54753796,
- "sha256": "dacb3b2973a7a40e2dec1685464c487a73994c8b33e2725d5cce7fab75273243",
- "note": "상륙 작전에 해병이 직접 나선다. 장갑차에 올라타고, 모래밭에서 내려 진지를 쏘고, 고지에 태극기를 올린다. 해병대 섬에도 해병이 지낸다. 신병은 목봉을 들고, 여섯 명이 고무보트를 이고 해변을 돈다. 작전에서 돌아오던 배가 가끔 바다 끝까지 헤매던 것을 고쳤다.",
- "sig": "jb/1XWw8SgIcecgAPbeRCiCx48c/ucqjZRGhaYa64i6RO6nFTgYa+DNPdmsObxeWdZW2arhk4b/iFJwzz70v4pEa+yP5F85ChlEvPp1pWcRFPlo7fM50ywhNMmUUeex/DeQGacuQTnTqOkVx7SGK+OPTesqgHbjhR0zeL+8jscA/iCz0a8eIM1gPPX8whVaz/ZCKCUVeVEXUsyrMMzYCzcRLDTQ5hMRU9+B8C3dAXj1iCCLWLVa4cC8RRHYkofYzLsb8Lmy2tVb3VKoeYHDAuKujp8r1DsCjYXauZTgXWq71muqNQo3efAVoPGgNU3Kibh4M9C4dgf6v2sexiQKwcA=="
+ "file": "v69.pck",
+ "size": 54836612,
+ "sha256": "0feb71b9d269891227667d03f02fdf1277f21122e442f6a95a4710736a3c31ad",
+ "note": "전대로 싸우면 편대마다 역할을 나눠 맡는다. 주공은 앞장서 싸우고, 엄호는 곁에서 날아오는 유도탄을 막아 주고, 차단은 적 뒤로 돌아간다. 세 갈래로 나눠 서서 함께 들어가고, 앞뒤로 에워싼 적은 더 크게 다친다. 함대 편제의 '전대 추천'을 누르면 알맞은 편대끼리 묶어 준다. 싸우던 배가 바다 끝까지 나가거나 줄지어 서 버리던 문제도 고쳤다.",
+ "sig": "ewjCCTgR9ePC6qMrGaB0sTxaVCsaKNCMIr4GwHO5nF0JQHCt9XKPs3UEUf0+IdrucuzgqvoIzd+Nwt3TQhu+9FAJ4lXEtzO1R4X2AElMZ1X2/82Z/TUibmc3/hczqGRtWg6oBgmEz8LOHjEH5YgExJIe65jrDVKrVCFvN5SBO+I5E/XitxH0VrXjT2izVbtaAAh1sM9eZJ1JUDhBG7sB/5t63qzvmP4VeLJtAnwGUZQtQHYlZV6A9gtUVOu8i2/vJVmDkC4hgGq1iEkJTWpcyqTqCZlY2U1/jHodfyOV9NobGLlMDAvOdfCe6dfau3zB48J2Fee4WIghYSpx1w9d1Q=="
 }
