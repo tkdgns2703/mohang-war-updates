@@ -1,9 +1,9 @@
 {
- "ver": 67,
+ "ver": 68,
  "base": 33,
- "file": "v67.pck",
- "size": 53035692,
- "sha256": "89f789a569aa5756d81b6407afb49c0143698ddb3d019c3ee4ffcce694d4a24e",
- "note": "간부가 생겼다. 편대장과 참모를 뽑아 자리에 앉히면 그 사람의 능력만큼 부대가 좋아진다. 반년마다 진급 심사가 열린다. I를 누르면 인사과가 열린다.",
- "sig": "GEgL07oh0YvWKtcDxi/igHUfO9iGI0fQXcFlLBl/HnE5EYJHis/wKhVrmX6FNsBGgCV5Wf0qUptjrwA0Oiom5AUqphEXHLf1mT+0BVh2xPEwXQ8Q+S2MXA5o4d/ensNcQuC+tDeRtMTDiCgAu04EFU8pziDwzoWE3RCV7oSyj8mIxItGZ5VOulMEL6FfD/Ap//+Ri5+R8kGvRWsD3Nr6JgIKkQNfSMwu5aX8rTl4GszOATA0XMhA734+1G4nsI4jKYMdyCY6lzG/uypCfScuycUkXPOT+H+mLUA7rEkaJyOvZfjZWbl2yi6BK3QVqm6wvXCPkQII5J882qEewRgLJw=="
+ "file": "v68.pck",
+ "size": 54753796,
+ "sha256": "dacb3b2973a7a40e2dec1685464c487a73994c8b33e2725d5cce7fab75273243",
+ "note": "상륙 작전에 해병이 직접 나선다. 장갑차에 올라타고, 모래밭에서 내려 진지를 쏘고, 고지에 태극기를 올린다. 해병대 섬에도 해병이 지낸다. 신병은 목봉을 들고, 여섯 명이 고무보트를 이고 해변을 돈다. 작전에서 돌아오던 배가 가끔 바다 끝까지 헤매던 것을 고쳤다.",
+ "sig": "jb/1XWw8SgIcecgAPbeRCiCx48c/ucqjZRGhaYa64i6RO6nFTgYa+DNPdmsObxeWdZW2arhk4b/iFJwzz70v4pEa+yP5F85ChlEvPp1pWcRFPlo7fM50ywhNMmUUeex/DeQGacuQTnTqOkVx7SGK+OPTesqgHbjhR0zeL+8jscA/iCz0a8eIM1gPPX8whVaz/ZCKCUVeVEXUsyrMMzYCzcRLDTQ5hMRU9+B8C3dAXj1iCCLWLVa4cC8RRHYkofYzLsb8Lmy2tVb3VKoeYHDAuKujp8r1DsCjYXauZTgXWq71muqNQo3efAVoPGgNU3Kibh4M9C4dgf6v2sexiQKwcA=="
 }
