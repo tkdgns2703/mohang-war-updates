@@ -1,9 +1,9 @@
 {
- "ver": 65,
+ "ver": 66,
  "base": 33,
- "file": "v65.pck",
- "size": 52558396,
- "sha256": "9b654d31f6aa2d0cfe6ce35770a63372683d579df04aa6e983c9d41a86fb2b43",
- "note": "상륙 작전에 전차와 헬기가 함께 간다. 전차는 상륙주정을 타고 건너가 해변의 진지를 부수고, 헬기는 숨은 진지를 찾아낸다.",
- "sig": "i5YExt7piLlU102+nggeI3TBV7aJgXcQ2kLJXNi+3erQq/tsCLSndnjgc43ba51uU+ijfCFdJ6x6NNRxln9tgW4GbqJ4PHaAb8r3Upoza216cvQxEEIBLz3gAC0csB9noMKsuzKPebNpH6o7Yc/HMFZO6lkJLKoTRP+IU8oWUC8ID0rNCPdCInE7VOFjHWFcnfuHOlARDjDJp49kxLg4jKPws8a6Rs2fipZ2EZnP6keqwNIVMCSTgpjXMwo4eaNYSxfdSPA5Ccv/5a4QHe6oGxJ7VVthtOU0uBJmzvhOEst/ffXUvXjSvIEApRNV+ESaJYChHlyxBo1v/dvJO+kqZA=="
+ "file": "v66.pck",
+ "size": 52733672,
+ "sha256": "041ab402fb86a993bd1b8f5a2b65f3c3269985c011e1ffd4337beca757b1c123",
+ "note": "신병이 들어오고 병장이 전역한다. 배마다 승조원이 타고, 바다에 나가 일할수록 숙련이 올라 강해진다. I를 누르면 인사과가 열린다.",
+ "sig": "tOJ2MSmRE4TMWvJ1sTTmHB4uV47FFA5knLsYHObj55lSPX2avdXaJLNfPfQ4H20imy3sUvkEEBWzHEqNH7j3mJ1C6JYqWAP1tIAQVxqYXHf19kIsMoLGw5aeELMaA9a7BDjF0gDxHbNW5CFZ9vbbtBDbpjRon+whUHxUPlaKRCCYCqRvsy495e0dGrBVzPgqOf0URlQLT9aeywhph+UKt77uh5rvM3GjOycfXZgWOmL43zsqOeA6WxWhQYIz9xQdK1cFI5deFWHvWCOPYeauBbZw1KxKSNAngibcPeoj14FxCMVbXWMOAJ+c5XWP5Qc1KBTebt7cmHCl2boJd35RDA=="
 }
