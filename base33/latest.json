@@ -1,9 +1,9 @@
 {
- "ver": 63,
+ "ver": 64,
  "base": 33,
- "file": "v63.pck",
- "size": 49968204,
- "sha256": "6d59bd21bcb11cd39b8f5c58e9811609fd04e5f37cfb52dbd081d977f395ad72",
- "note": "식당, 마트, 의무대, 종교관, 유류고, 탄약고를 해병대 색으로 섬에도 지을 수 있다. 건물 간판의 글씨를 또렷하게 새로 만들었다. 전차가 해변에 멈춰 서던 것과 헬기가 산등성이를 스치듯 넘던 것을 고쳤다.",
- "sig": "boBwV3GA4Nk0Kl26Ga4XugeMi24TGV4ZZvjE3MSKiK6rQ26eNR4WMLwc1N20brPay8ILbsuoKkPemkBa3Nt/nnfRq+9FtVWI5vHVzlMB11QGJnwAX8GHs0Nh4SygYX1/3+pWMfSrmz+a95J1lLwFtoZSwny6BHb6N8eRHnteir30o8Ed6nJRs0dwwXEZQMqu+TdhkVzP/Xx8K2lXY15xjSLyxfzlfho/ec5Z5jk5jnzR82EhiLflHGIXajjY65JRg6o2Lcv1nlci2KzNojcg3Ju82xbLv/ITGV02qzaLZVS+yrviaGmqB8h14PI4x3RAKuBCiMoYSCRiVawyd3nEJQ=="
+ "file": "v64.pck",
+ "size": 52311012,
+ "sha256": "0585a5d52153be7202313b84d76976ab3ae56876ffe14afa799eb7536e861b99",
+ "note": "해군 병사들이 기지에서 지낸다. 길과 부두를 오가고, 문 앞에서 경계를 서고, 연병장에서 행진하고 축구도 한다. 사람 수는 환경설정에서 고른다.",
+ "sig": "J0DrrXZGg+9BT3VPi+4qYnx04wUJ2O2myxnI4/wsQzrGelpgiEOzdTxqWxtmfvt6bQg2ovSU5NrIhMye/GTF7Go6VlHZzo6cnP3ncG8jAkhPzNHsGrK5xBkiOuqUU2YsnSI37HF7aw81jktVkgHrscqySg7iXxkXQw3E3K4H1FbFoNfkitnpmvZA9R2e3bUsELqb72aAlqOXLXRkqwrAmt/ltz/2obLJQCfm+g44+moldhwHt5yfbskEbY9akRsI+bCKueWUBS9ADonsNQXF/ZcXYk02/ezY7qwlrA7xCS56QA+bxbjVAfAGBBcorToAk+6LYQm7PL7oFmZ1UklDOA=="
 }
