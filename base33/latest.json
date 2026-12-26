@@ -1,9 +1,9 @@
 {
- "ver": 71,
+ "ver": 72,
  "base": 33,
- "file": "v71.pck",
- "size": 57079284,
- "sha256": "5629d940561ff329048b4b4f10fec0d8753ba51f007bedf9901d740165053a63",
- "note": "기지에 작은 일이 생긴다. 10분에서 15분마다 건물 하나에 말풍선이 뜨고, 누르면 두 가지 가운데 하나를 고른다. 사기나 명성, 예산을 얻고 어느 쪽도 손해는 없다. 어촌에서 보낸 생선을 굽고, 생일 케이크를 자르고, 견학 온 학생들과 사진을 찍는다. 마당에는 그 물건이 놓이고 장병들이 모여든다.",
- "sig": "X93uWg0XZ8vBYUGRM2RfOzHw++ahCOQTGCjwf9IkO6Zv3f79aZLkqu+QvUWHaRno59rv9Bv02+w43Djv51gyeNq0LXBalyUM+EU0Gbj9XEHHJV2rP+fsQo6lYQ6TsvtVjvAcRL99Ur2jKz/5FoNBUMIo/9esOsnOqWQxp5OSSthjyk03Czxdy1qgWY1cPQGDpaW25vozCCPZfVx8LscEDma9523SVNXhH04kTut7iJwniOBWlBvJu0DMIwA7GN/K71/LisYavKSBG1R/JIoROk7XtLgdpslTmzJKc7Bv+RJ0LgqqOBR4+EtFjfYoqEoq7pCRYUQxhye/OxvpWI4M8g=="
+ "file": "v72.pck",
+ "size": 66339460,
+ "sha256": "36b84a40b794627c73e3fd403593c4ac724298e180feecb072886c39200e6cc7",
+ "note": "해군 건물 열한 가지를 새로 지을 수 있다: 위병소, 목욕탕·이발소, 수송대, 소화방수훈련장, 전투체력단련장, 군수보급창, 해군통신소, 군악대 공연장, 민군합동정비도크, 해난구조전대, 잠수함전대. 군악대가 연주하고, 훈련장에서는 불을 끈다. 뒷산 비탈에도 옹벽을 쌓고 지을 수 있다. 부두 시설은 바닥에 제대로 내려앉는다.",
+ "sig": "Zz+/GHMdxOmlAtSNvygkVqXZOnDYW6jIMayg31GsfaQVftAqbMUcaPS+A67nM0gHq1VSZ4w/EZXcYcLWwuFhcOcHK2w6HkcgfAz4ojmh3FrER1ftH05Qx8n/LF8rj8iDTNQNYmA+VfKrHauMTj6UE+Jtiyxo9YldgWYx4voMv8m+nLrrQwx2yj3WTH9tQbxhezwqDH18WLEWjPb0VP4nuy3W8yINX9I8V2/lt9fjETuJ0YLr6JJtCXC5fSZ0STHDqfk/vZCCNPXrjr9duTlhvwReFL8A+urUDDp8IZOWUWGVzHmcGi2N20BbalvmTsh3/SBTNSKH7V4j0K19zIw/mw=="
 }
