@@ -1,9 +1,9 @@
 {
- "ver": 75,
+ "ver": 76,
  "base": 33,
- "file": "v75.pck",
- "size": 63306004,
- "sha256": "7702683cb25dc5c7eb7f37cf90dcc9e5a140639445c09331e3a724c3e69858c3",
- "note": "기념일 열여섯 날에 기지가 저절로 꾸며지고, 기동 전단부터 함대를 모두 모으는 관함식을 연다.",
- "sig": "HhPGUSLw0zNDPU2ehuWhOiyuN+Prm33noEE9RHDGFJ6NPvyJG3rRRhF9B/cP1HlyUw6XESm7xAKqd6GUPBOyhlRjQSPe5V2DdCMeUiNv54zTHC7ndqcoO+K9ofXa+qqbrQbOx8Zsu14dzyThRvx+bmlkInj7r2eEU/5U8c7eC5tvssIHpJO+Ql1TprfYGdocOchIQl8JTLBeFXWg13RUwF2YdLER+Se8csg67BvrTJPD0LVUSo/ZnG+v0IAx2GDQc8rG2j46PK7BdmFdTm+DfNN77zNrqxeZ//NLrZ1tBMZqDUniWsR3a7OxsDs59BFN5lkbUYR9SOZdSfON+ggXgw=="
+ "file": "v76.pck",
+ "size": 67063812,
+ "sha256": "47afe5dc76900780e839dd98505d1373211fb62a9683313e6ba7d6d125797f2c",
+ "note": "육상 건물 열여섯 채에서 행사 열일곱 가지를 연다. 주민과 가족이 찾아오고, 정문 차단기가 사람에 맞춰 오르내린다.",
+ "sig": "ko6dVHfrJKFdUbKj0O0t4vI1n+Egj0rIt+gZzK3ZQxsB0VB1nCk+9jHUsVn7MkzYsK107PZT/LXBoIS3NtVG781Azv6SPn8MUoTmkel8BU/Ym76ecv8lFU/tjM3/zvDjAbzK2QBXMjIlB+Ipm37DJPHLD0g78G6rCz1o9o5ZDt7xOkF+y6ZcHUUr+J742lEQnkz+r2pKodBRVOcVYftEj/+ooAM3jRlscuh0hvWhONS5WP2LmCKZq4LFvVSq7I/19jyA6l3hJKzsZyTqO4Kse4343Ij+zklsHnT3TAQpHo8GvBsIoFzg7VI9eRGqX74A76zWdLI1P3MJ3sIadNsv/Q=="
 }
