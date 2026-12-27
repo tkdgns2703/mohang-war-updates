@@ -1,9 +1,9 @@
 {
- "ver": 72,
+ "ver": 73,
  "base": 33,
- "file": "v72.pck",
- "size": 66339460,
- "sha256": "36b84a40b794627c73e3fd403593c4ac724298e180feecb072886c39200e6cc7",
- "note": "해군 건물 열한 가지를 새로 지을 수 있다: 위병소, 목욕탕·이발소, 수송대, 소화방수훈련장, 전투체력단련장, 군수보급창, 해군통신소, 군악대 공연장, 민군합동정비도크, 해난구조전대, 잠수함전대. 군악대가 연주하고, 훈련장에서는 불을 끈다. 뒷산 비탈에도 옹벽을 쌓고 지을 수 있다. 부두 시설은 바닥에 제대로 내려앉는다.",
- "sig": "Zz+/GHMdxOmlAtSNvygkVqXZOnDYW6jIMayg31GsfaQVftAqbMUcaPS+A67nM0gHq1VSZ4w/EZXcYcLWwuFhcOcHK2w6HkcgfAz4ojmh3FrER1ftH05Qx8n/LF8rj8iDTNQNYmA+VfKrHauMTj6UE+Jtiyxo9YldgWYx4voMv8m+nLrrQwx2yj3WTH9tQbxhezwqDH18WLEWjPb0VP4nuy3W8yINX9I8V2/lt9fjETuJ0YLr6JJtCXC5fSZ0STHDqfk/vZCCNPXrjr9duTlhvwReFL8A+urUDDp8IZOWUWGVzHmcGi2N20BbalvmTsh3/SBTNSKH7V4j0K19zIw/mw=="
+ "file": "v73.pck",
+ "size": 74555848,
+ "sha256": "e7b8e66ee08346a54c14f9d70275ab081bf778b024085fbceaff27f817ac9cf9",
+ "note": "기동 전단부터 서쪽 바다를 메워 새 땅을 만들 수 있다. 군항 탭의 2쪽에서 공사를 시작한다. 매립지에는 해군사관학교, 해군검찰단, 해양의료원, 군수사령부, 교육사령부가 선다. 생도들이 조회하고 행진하고, 모항 사람들이 다리를 건너 매립지까지 걸어 다닌다. 건물의 자리가 모자랄 때는 다른 건물도 매립지로 옮길 수 있다.",
+ "sig": "ElhUpsVxPeKZQl9UKejwUb5fPjUSyxM8VZP437Ck84Kzvdyp5JCv8sJlNCcxJPslcvAAWuJBktpkGnSI8RmybWfuLtr35piMjVVD3TNrrcUp1D2GuLJk84ywofi8nbFwtOY67qmd7f4mGHks28cs2I5GW/1ofESg9O/JZwIRvg6/GlmKr6EBsxk0YAIOZQTFuwusOduGXPJK3YcsRyn3Ll+xg0//etMx53I7gSHZ1udpQua7BCj9wu+UpBgrcCsMQ40ecG9s1zxFHbamLh9SKxOEmdTuCXd1tld0MbFIR8+p3Ukmml0Lt/Eze17f19lO6aM+y2sHmULCB+Zj+qnIYw=="
 }
