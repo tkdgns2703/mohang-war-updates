@@ -1,9 +1,9 @@
 {
- "ver": 74,
+ "ver": 75,
  "base": 33,
- "file": "v74.pck",
- "size": 61807708,
- "sha256": "d5b3182ec53587072cdd36273448e63d6ab8e136792d615ebabd51b81ecd093e",
- "note": "새로 짓는 건물이 여섯 채다. 모두 기동 전단부터 짓는다. 해군항공대와 유류정제창은 서쪽 매립지에만, 해군정보단, 특수전전대, 군인 아파트, 해군복지회관은 마당과 매립지 어디에나 짓는다. 해군항공대의 헬기는 스스로 떠서 훈련하고, 구조 작전과 함대 싸움을 도우러 날아간다. 정보단은 작전을 더 많이 찾아오고 습격을 늦춘다. 여섯 채에서도 사람들이 일하고 지낸다. 매립 공사 때 큰 배는 공사 배가 지나갈 때까지 기다렸다가 건넌다. 내려받는 크기도 줄었다.",
- "sig": "PMgTail0WZDvPEygP+b+qcMXjPluLWc3KtAE+ihshSdpHMPx9wsdQT2MYmuW241RguUs8w2d8ZkJ7fTwNP2rJpZ1UEiTukYCWnVnvI93fZMLQiYmJJxScff7uuW+EF90mJhs/6xo3HsSEQXCLj80XQJANDmhGWTH8eQXIi6tI4cVqsVTQCHIoI7/qKNk6za9VZheaWBmYYBuniqxRFPeh1u3jNPaEJmevuIeJlTc/7Cpm/6h996ScQWxAme936HU3RIh+KRjwdmLIJwGxoXp0opAka41O0isafeYlLWcIMm4V9LtXDgoBKMJ0vVD/Y+vANh4kyAAsjUX5XC8e00MoA=="
+ "file": "v75.pck",
+ "size": 63306004,
+ "sha256": "7702683cb25dc5c7eb7f37cf90dcc9e5a140639445c09331e3a724c3e69858c3",
+ "note": "기념일 열여섯 날에 기지가 저절로 꾸며지고, 기동 전단부터 함대를 모두 모으는 관함식을 연다.",
+ "sig": "HhPGUSLw0zNDPU2ehuWhOiyuN+Prm33noEE9RHDGFJ6NPvyJG3rRRhF9B/cP1HlyUw6XESm7xAKqd6GUPBOyhlRjQSPe5V2DdCMeUiNv54zTHC7ndqcoO+K9ofXa+qqbrQbOx8Zsu14dzyThRvx+bmlkInj7r2eEU/5U8c7eC5tvssIHpJO+Ql1TprfYGdocOchIQl8JTLBeFXWg13RUwF2YdLER+Se8csg67BvrTJPD0LVUSo/ZnG+v0IAx2GDQc8rG2j46PK7BdmFdTm+DfNN77zNrqxeZ//NLrZ1tBMZqDUniWsR3a7OxsDs59BFN5lkbUYR9SOZdSfON+ggXgw=="
 }
