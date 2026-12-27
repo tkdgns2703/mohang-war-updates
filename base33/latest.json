@@ -1,9 +1,9 @@
 {
- "ver": 73,
+ "ver": 74,
  "base": 33,
- "file": "v73.pck",
- "size": 74555848,
- "sha256": "e7b8e66ee08346a54c14f9d70275ab081bf778b024085fbceaff27f817ac9cf9",
- "note": "기동 전단부터 서쪽 바다를 메워 새 땅을 만들 수 있다. 군항 탭의 2쪽에서 공사를 시작한다. 매립지에는 해군사관학교, 해군검찰단, 해양의료원, 군수사령부, 교육사령부가 선다. 생도들이 조회하고 행진하고, 모항 사람들이 다리를 건너 매립지까지 걸어 다닌다. 건물의 자리가 모자랄 때는 다른 건물도 매립지로 옮길 수 있다.",
- "sig": "ElhUpsVxPeKZQl9UKejwUb5fPjUSyxM8VZP437Ck84Kzvdyp5JCv8sJlNCcxJPslcvAAWuJBktpkGnSI8RmybWfuLtr35piMjVVD3TNrrcUp1D2GuLJk84ywofi8nbFwtOY67qmd7f4mGHks28cs2I5GW/1ofESg9O/JZwIRvg6/GlmKr6EBsxk0YAIOZQTFuwusOduGXPJK3YcsRyn3Ll+xg0//etMx53I7gSHZ1udpQua7BCj9wu+UpBgrcCsMQ40ecG9s1zxFHbamLh9SKxOEmdTuCXd1tld0MbFIR8+p3Ukmml0Lt/Eze17f19lO6aM+y2sHmULCB+Zj+qnIYw=="
+ "file": "v74.pck",
+ "size": 61807708,
+ "sha256": "d5b3182ec53587072cdd36273448e63d6ab8e136792d615ebabd51b81ecd093e",
+ "note": "새로 짓는 건물이 여섯 채다. 모두 기동 전단부터 짓는다. 해군항공대와 유류정제창은 서쪽 매립지에만, 해군정보단, 특수전전대, 군인 아파트, 해군복지회관은 마당과 매립지 어디에나 짓는다. 해군항공대의 헬기는 스스로 떠서 훈련하고, 구조 작전과 함대 싸움을 도우러 날아간다. 정보단은 작전을 더 많이 찾아오고 습격을 늦춘다. 여섯 채에서도 사람들이 일하고 지낸다. 매립 공사 때 큰 배는 공사 배가 지나갈 때까지 기다렸다가 건넌다. 내려받는 크기도 줄었다.",
+ "sig": "PMgTail0WZDvPEygP+b+qcMXjPluLWc3KtAE+ihshSdpHMPx9wsdQT2MYmuW241RguUs8w2d8ZkJ7fTwNP2rJpZ1UEiTukYCWnVnvI93fZMLQiYmJJxScff7uuW+EF90mJhs/6xo3HsSEQXCLj80XQJANDmhGWTH8eQXIi6tI4cVqsVTQCHIoI7/qKNk6za9VZheaWBmYYBuniqxRFPeh1u3jNPaEJmevuIeJlTc/7Cpm/6h996ScQWxAme936HU3RIh+KRjwdmLIJwGxoXp0opAka41O0isafeYlLWcIMm4V9LtXDgoBKMJ0vVD/Y+vANh4kyAAsjUX5XC8e00MoA=="
 }
