@@ -1,9 +1,9 @@
 {
- "ver": 76,
+ "ver": 77,
  "base": 33,
- "file": "v76.pck",
- "size": 67063812,
- "sha256": "47afe5dc76900780e839dd98505d1373211fb62a9683313e6ba7d6d125797f2c",
- "note": "육상 건물 열여섯 채에서 행사 열일곱 가지를 연다. 주민과 가족이 찾아오고, 정문 차단기가 사람에 맞춰 오르내린다.",
- "sig": "ko6dVHfrJKFdUbKj0O0t4vI1n+Egj0rIt+gZzK3ZQxsB0VB1nCk+9jHUsVn7MkzYsK107PZT/LXBoIS3NtVG781Azv6SPn8MUoTmkel8BU/Ym76ecv8lFU/tjM3/zvDjAbzK2QBXMjIlB+Ipm37DJPHLD0g78G6rCz1o9o5ZDt7xOkF+y6ZcHUUr+J742lEQnkz+r2pKodBRVOcVYftEj/+ooAM3jRlscuh0hvWhONS5WP2LmCKZq4LFvVSq7I/19jyA6l3hJKzsZyTqO4Kse4343Ij+zklsHnT3TAQpHo8GvBsIoFzg7VI9eRGqX74A76zWdLI1P3MJ3sIadNsv/Q=="
+ "file": "v77.pck",
+ "size": 71423528,
+ "sha256": "4d865d501ae3fc792a718c11b7d2a950b767c4ac56a9017f7992dfff9fc522e7",
+ "note": "매립지 건물 여덟 곳에서 새 행사를 연다. 졸업·임관식, 축하 비행, 강하 시범, 가족 운동회, 장병 결혼식, 방산 전시회, 외국 해군 초청 교육, 해외 의료 지원.",
+ "sig": "hsfYcqKVjp+R+/OPspcAksSIWursoEgDKyCmIfUAnu5uL8P3BZs4b5ph/dKtTuLiR3ZNnrtpt5FqMN8wC2jnpIvrbJEhEE4ckz0CyGIm5gFs/DTNcnCfl5DVvsN5rBQX0Ys57c0PDt5QGQG1lLWrIJpYLUcPUEM44fgVTAGioXNe1wQu1j8VDbVQsM/cSQZsrWcpaavtnzXagzT8hCPRV2najOQJkZF1ySniJ1sJEhLAYj4S/niJROhHyUndq26bC7n+L3qw1DzL6uEaDXlXfmj7A759gZrdaTDWo/7H9vpP2qJovl7w3OJAM3sK2GxXdTglGKM8jhOcVyEVvadEgg=="
 }
