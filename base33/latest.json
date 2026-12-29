@@ -1,9 +1,9 @@
 {
- "ver": 78,
+ "ver": 79,
  "base": 33,
- "file": "v78.pck",
- "size": 72352396,
- "sha256": "6bb960f61be3dda93ff84907f21ad17082ef20ee2ab8fd2fb923c9f2aee72041",
- "note": "잠수함 추적 작전이 생겼다. 초계기가 음탐 부표를 뿌리고 헬기가 음탐기를 물에 담가 숨은 잠수함을 찾는다. 신호를 보내 떠오르게 하거나 어뢰로 친다.",
- "sig": "qiMeupkeNiPeVFvtUbBsyiPWRVXk15oxEJOQ4r6cS7HAssOxtyAP10WZSeWEFwJ+R3iHu94sA267lkzYMatpQmSo8/XlH96oxsED59duA0MFFXGC2uGK9PwweGZnRXnqoOWwaxISP14h/FfQ90UiCyOViyE9gQufxc0S1nN8BBUWJjYZqIo2jl+sI5zyrYcpdBXXvbVk5nOQD9aXzOu4mLlgcJhwTY+24YFZKTsXvLrtDOJ2XSNijiqae7FaYQ0u8yUO1FuXULXRNnt1YjVX2kALz6q7atdexU2Qr5o0W1AMrvrJEE1RyfbT5BQ2/kcnrPH61fb0r66+C9hZJA84uA=="
+ "file": "v79.pck",
+ "size": 72448468,
+ "sha256": "181586fd729a89e092cb93e2ef82cd971fb25fb09e9851979dc48ebf05bd4ace",
+ "note": "오른쪽 아래에 해도가 생겼다. Tab으로 크게 편다. 건물, 배, 작전에 마우스를 올리면 설명이 뜨고, 오른쪽 클릭하면 시킬 일을 고르는 메뉴가 뜬다.",
+ "sig": "fDWgFlzD+Ve38JLxAZfThkb65Pw3OyOynrwI6Mz/f59K/K/yrsOW9Zs8Bq4uYYZIqSEF/59rF9IIntEWe+/rt0EvdxT7EFQRaHHl2Dh+ZI972dXQK3WU7vg0M6OS3deVPnzhJMYW0ZQRxt1pfABk7q4/R1Kq9Y7BmzHsXOTPi49DRnE4i1woxYqUjbTlEMAI3Ioz7/ggMtNk2CcvKMFQ/1EPFVeSknH4KDmQZYlbL9VciVZTvgHcD6tAV3QBShH61zwaNUEgrHEc34rcbVxRe/sqgoTMCaH15VvGDcst5DVq++b9CXX0X+w+5KvGbgfIJox2ljlwRQiY6Pwr6WiS0g=="
 }
