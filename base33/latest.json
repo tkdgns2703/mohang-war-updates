@@ -1,9 +1,9 @@
 {
- "ver": 77,
+ "ver": 78,
  "base": 33,
- "file": "v77.pck",
- "size": 71423528,
- "sha256": "4d865d501ae3fc792a718c11b7d2a950b767c4ac56a9017f7992dfff9fc522e7",
- "note": "매립지 건물 여덟 곳에서 새 행사를 연다. 졸업·임관식, 축하 비행, 강하 시범, 가족 운동회, 장병 결혼식, 방산 전시회, 외국 해군 초청 교육, 해외 의료 지원.",
- "sig": "hsfYcqKVjp+R+/OPspcAksSIWursoEgDKyCmIfUAnu5uL8P3BZs4b5ph/dKtTuLiR3ZNnrtpt5FqMN8wC2jnpIvrbJEhEE4ckz0CyGIm5gFs/DTNcnCfl5DVvsN5rBQX0Ys57c0PDt5QGQG1lLWrIJpYLUcPUEM44fgVTAGioXNe1wQu1j8VDbVQsM/cSQZsrWcpaavtnzXagzT8hCPRV2najOQJkZF1ySniJ1sJEhLAYj4S/niJROhHyUndq26bC7n+L3qw1DzL6uEaDXlXfmj7A759gZrdaTDWo/7H9vpP2qJovl7w3OJAM3sK2GxXdTglGKM8jhOcVyEVvadEgg=="
+ "file": "v78.pck",
+ "size": 72352396,
+ "sha256": "6bb960f61be3dda93ff84907f21ad17082ef20ee2ab8fd2fb923c9f2aee72041",
+ "note": "잠수함 추적 작전이 생겼다. 초계기가 음탐 부표를 뿌리고 헬기가 음탐기를 물에 담가 숨은 잠수함을 찾는다. 신호를 보내 떠오르게 하거나 어뢰로 친다.",
+ "sig": "qiMeupkeNiPeVFvtUbBsyiPWRVXk15oxEJOQ4r6cS7HAssOxtyAP10WZSeWEFwJ+R3iHu94sA267lkzYMatpQmSo8/XlH96oxsED59duA0MFFXGC2uGK9PwweGZnRXnqoOWwaxISP14h/FfQ90UiCyOViyE9gQufxc0S1nN8BBUWJjYZqIo2jl+sI5zyrYcpdBXXvbVk5nOQD9aXzOu4mLlgcJhwTY+24YFZKTsXvLrtDOJ2XSNijiqae7FaYQ0u8yUO1FuXULXRNnt1YjVX2kALz6q7atdexU2Qr5o0W1AMrvrJEE1RyfbT5BQ2/kcnrPH61fb0r66+C9hZJA84uA=="
 }
