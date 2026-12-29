@@ -1,9 +1,9 @@
 {
- "ver": 79,
+ "ver": 80,
  "base": 33,
- "file": "v79.pck",
- "size": 72448468,
- "sha256": "181586fd729a89e092cb93e2ef82cd971fb25fb09e9851979dc48ebf05bd4ace",
- "note": "오른쪽 아래에 해도가 생겼다. Tab으로 크게 편다. 건물, 배, 작전에 마우스를 올리면 설명이 뜨고, 오른쪽 클릭하면 시킬 일을 고르는 메뉴가 뜬다.",
- "sig": "fDWgFlzD+Ve38JLxAZfThkb65Pw3OyOynrwI6Mz/f59K/K/yrsOW9Zs8Bq4uYYZIqSEF/59rF9IIntEWe+/rt0EvdxT7EFQRaHHl2Dh+ZI972dXQK3WU7vg0M6OS3deVPnzhJMYW0ZQRxt1pfABk7q4/R1Kq9Y7BmzHsXOTPi49DRnE4i1woxYqUjbTlEMAI3Ioz7/ggMtNk2CcvKMFQ/1EPFVeSknH4KDmQZYlbL9VciVZTvgHcD6tAV3QBShH61zwaNUEgrHEc34rcbVxRe/sqgoTMCaH15VvGDcst5DVq++b9CXX0X+w+5KvGbgfIJox2ljlwRQiY6Pwr6WiS0g=="
+ "file": "v80.pck",
+ "size": 72824664,
+ "sha256": "15c48bb81b11def123f4b7af3c70afde6823367b81aa10530e737cda6eb023b7",
+ "note": "L 키로 현황표를 편다. 함정, 작전, 시설을 한 줄에 하나씩 보고 열 이름을 눌러 줄을 세운다. 현황표와 해도는 끌어서 옮기고 크기를 바꾼다. 환경 설정에서 키를 바꿀 수 있다.",
+ "sig": "qsQH+9pRCPyXsDif8+PTBPpBmn6giwF0r0WATCE1fc4VS5oQJEzLU0Ut2GAUNPUUjvKh+TtHf73j5Pe4WP4hH0MzseTU4BbYNpU9UblCf1ckVtnHBBwxBXrjEUErQbUHaapVVgC7yCtvMj9U1SIO1yqTIT1zyaa1kyt3P6eJhQTsy6dOhdGJ9q1Gx+SLphZWlq6fOm0jBq7l4qlkH+lqBcFX+iaGR0WE78btnZGmFfpdxs/1bZ+Ofw/cqTWFNKf4Xr/ybHFH7Ic3LhYnhmtMZhPstLvEBb77BWNpcoc0Eq99vNpmIso2YQsr3y6NxVsbI/OVowyooaofBW6isc6DXw=="
 }
