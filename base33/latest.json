@@ -1,9 +1,9 @@
 {
- "ver": 80,
+ "ver": 81,
  "base": 33,
- "file": "v80.pck",
- "size": 72824664,
- "sha256": "15c48bb81b11def123f4b7af3c70afde6823367b81aa10530e737cda6eb023b7",
- "note": "L 키로 현황표를 편다. 함정, 작전, 시설을 한 줄에 하나씩 보고 열 이름을 눌러 줄을 세운다. 현황표와 해도는 끌어서 옮기고 크기를 바꾼다. 환경 설정에서 키를 바꿀 수 있다.",
- "sig": "qsQH+9pRCPyXsDif8+PTBPpBmn6giwF0r0WATCE1fc4VS5oQJEzLU0Ut2GAUNPUUjvKh+TtHf73j5Pe4WP4hH0MzseTU4BbYNpU9UblCf1ckVtnHBBwxBXrjEUErQbUHaapVVgC7yCtvMj9U1SIO1yqTIT1zyaa1kyt3P6eJhQTsy6dOhdGJ9q1Gx+SLphZWlq6fOm0jBq7l4qlkH+lqBcFX+iaGR0WE78btnZGmFfpdxs/1bZ+Ofw/cqTWFNKf4Xr/ybHFH7Ic3LhYnhmtMZhPstLvEBb77BWNpcoc0Eq99vNpmIso2YQsr3y6NxVsbI/OVowyooaofBW6isc6DXw=="
+ "file": "v81.pck",
+ "size": 75285120,
+ "sha256": "2fa552235e1df14122399a6f2cec8988a9c7533d20d5b8cb6a259ad73098d061",
+ "note": "게임의 글자를 모두 새 글꼴 Pretendard로 바꿨다. 큰 화면에서 흐리던 글자가 또렷해졌다. 건물이 많아도 이름표가 겹치지 않고, 이름표를 누르면 그 건물이 골라진다. 현황표와 해도를 끌면 창이 마우스를 똑같이 따라온다.",
+ "sig": "ayWDhfKCoVVhvuBHvaQG8N5eNjkuTx+ovSs3ca/Dqh+iu1FHsVk11WeirKNCGGikMSEXJaJ84eZ4xIQrnfoOuvVYhOQ7pioBKYQdtnfeW6xgdhdQ7dm1k3zztI5FBU/+wRm3ujuwwBXBaediCDGqhWFCeYP3FsA8zwuOgdBYrSta++9iQND3DLDWkOgNjn09PZPd7yHdjOZmoQLJWVejx34v4i11KYV1e9WwblHVOdBJKIKoeOjk4h6h+nTCnS1zcgeBWAvtMG+zwSoLS72EYYdHIUdG7IyfTZnFoE5TwCWv3uj5ddIOocFm8RHJZh6zGJq4TQxslBDTwkAIcCleFQ=="
 }
